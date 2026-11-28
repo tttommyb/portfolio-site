@@ -9,7 +9,7 @@
   "playLink": "",
   "codeLink": "",
   "tags": ["Unity", "C#", "First Year Project"],
-  "featured": true,
+  "featured": false,
   "media": [
     { "type": "video", "src": "videos/mm_cc/demo.mp4" },
     { "type": "video", "src": "videos/mm_cc/swinging.mp4" }

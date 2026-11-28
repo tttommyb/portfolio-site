@@ -10,7 +10,7 @@
   "playLink": "",
   "codeLink": "",
   "tags": ["Unreal", "Blueprints", "Second Year Project"],
-  "featured": false,
+  "featured": true,
   "media": [
     { "type": "video", "src": "videos/swinging-mechanic/GameplayDemo.mp4", "alt": "A video showcasing the mechanics" }
   ],

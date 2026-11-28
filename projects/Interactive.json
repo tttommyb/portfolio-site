@@ -10,7 +10,7 @@
   "playLink": "",
   "codeLink": "",
   "tags": ["Unity", "C#", "First Year Project", "Maya"],
-  "featured": true,
+  "featured": false,
   "media": [
     { "type": "image", "src": "images/interactive/beach.png", "alt": "Florida Beach Environment" },
     { "type": "youtube", "src": "https://www.youtube.com/embed/2m_-1hyUmI4" }
