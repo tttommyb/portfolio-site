@@ -1,0 +1,23 @@
+{
+  "title": "Physics Based Grapple Mechanic",
+  "date": "November 2025",
+  "description": "A physics based grapple mechanic for a puzzle game",
+  "fullDescription": [
+    "This project was for an assignment where we were task with creating a simple movement mechanic in Unreal Engine 5 using blueprints. My mechanic was a grapple which allows the player to attach to hooks in the scene and swing from them. The mechanic interacts with different gameplay sytems such as a pulley hook which raises a door when attached too. The players grapple can also be broken when shot by enemy AIs.",
+    "As well as gameplay mechanics, the player has a companion which they can command and navigates the scene with them. The enemy AI is also able to navigate the level and always keeps the player insight"
+  ],
+  "image": "images/interactive/beach.png",
+  "playLink": "",
+  "codeLink": "",
+  "tags": ["Unreal", "Blueprints", "Second Year Project"],
+  "featured": false,
+  "media": [
+    { "type": "video", "src": "videos/swinging-mechanic/GameplayDemo.mp4", "alt": "A video showcasing the mechanics" },
+  ],
+  "skills": [
+    "Unreal Engine 5",
+    "Blueprints",
+    "Gameplay sytem design",
+    "Physics based maths"
+  ]
+}
