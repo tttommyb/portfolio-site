@@ -15,8 +15,8 @@
     	"type": "video",
     	"src": "videos/spells-and-stuff/gameplay_compressed.mp4",
     	"alt": "A video the core gameplay",
-    	"previewStart": 43,
-    	"previewEnd": 60
+    	"previewStart": 20,
+    	"previewEnd": 45
     },
     { "type": "image", "src": "images/spells-and-stuff/menu.png", "alt": "Spells and Stuff Menu" },
     { "type": "image", "src": "images/spells-and-stuff/game.png", "alt": "Spells and Stuff Main Area" },
