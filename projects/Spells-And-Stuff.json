@@ -1,9 +1,10 @@
 {
   "title": "Spells and Stuff",
   "date": "2026",
-  "description": "A small wizard sandbox game made for a game jam",
+  "description": "A wizard sandbox game made in a week-long game jam where players discover new spells by combining words.",
   "fullDescription": [
-    "A small wizard sandbox game made for a game jam."
+    "Spells and Stuff is a wizard sandbox game developed in Unity with a small team of coursemates during the week-long University of the West of England Starting Block Game Jam. Built around the theme 'Grow Something New,' the game challenges players to experiment and discover new spells by combining different words.",
+    "My primary focus was engineering the spell combination system and visual spell effects in C#, alongside contributing to the overall creative design. Working within a strict one-week deadline also required disciplined scope management, rapid iteration, and coordinated Git workflows to deliver a playable build for the final showcase."
   ],
   "image": "images/spells-and-stuff/menu.png",
   "playLink": "",
@@ -12,11 +13,11 @@
   "featured": false,
   "media": [
     {
-    	"type": "video",
-    	"src": "videos/spells-and-stuff/gameplay_compressed.mp4",
-    	"alt": "A video the core gameplay",
-    	"previewStart": 20,
-    	"previewEnd": 45
+      "type": "video",
+      "src": "videos/spells-and-stuff/gameplay_compressed.mp4",
+      "alt": "A video of the core gameplay",
+      "previewStart": 20,
+      "previewEnd": 45
     },
     { "type": "image", "src": "images/spells-and-stuff/menu.png", "alt": "Spells and Stuff Menu" },
     { "type": "image", "src": "images/spells-and-stuff/game.png", "alt": "Spells and Stuff Main Area" },
@@ -24,7 +25,10 @@
     { "type": "image", "src": "images/spells-and-stuff/book.png", "alt": "Spells and Stuff Spell Book" }
   ],
   "skills": [
-    "Unity",
-    "C#"
+    "Unity & C#",
+    "Spell combination system architecture",
+    "Visual spell effects & creative game design",
+    "Team collaboration & Git workflows",
+    "Scope and time management under a game jam deadline"
   ]
 }
