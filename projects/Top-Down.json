@@ -1,28 +1,24 @@
 {
-  "title": "Spells and Stuff",
+  "title": "Top Down Extraction Game",
   "date": "2026",
   "description": "A wizard sandbox game made in a week-long game jam where players discover new spells by combining words.",
   "fullDescription": [
     "Spells and Stuff is a wizard sandbox game developed in Unity with a small team of coursemates during the week-long University of the West of England Starting Block Game Jam. Built around the theme 'Grow Something New,' the game challenges players to experiment and discover new spells by combining different words.",
     "My primary focus was engineering the spell combination system and visual spell effects in C#, alongside contributing to the overall creative design. Working within a strict one-week deadline also required disciplined scope management, rapid iteration, and coordinated Git workflows to deliver a playable build for the final showcase."
   ],
-  "image": "images/spells-and-stuff/menu.png",
+  "image": "images/top-down/game.png",
   "playLink": "",
   "codeLink": "",
-  "tags": ["Unity", "C#", "Third Year Project"],
+  "tags": ["C++", "SFML", "Second Year Project"],
   "featured": false,
   "media": [
     {
       "type": "video",
-      "src": "videos/spells-and-stuff/gameplay_compressed.mp4",
+      "src": "videos/top-down/gameplay_compressed.mp4",
       "alt": "A video of the core gameplay",
       "previewStart": 38,
       "previewEnd": 45
-    },
-    { "type": "image", "src": "images/spells-and-stuff/menu.png", "alt": "Spells and Stuff Menu" },
-    { "type": "image", "src": "images/spells-and-stuff/game.png", "alt": "Spells and Stuff Main Area" },
-    { "type": "image", "src": "images/spells-and-stuff/customer.png", "alt": "Spells and Stuff Customer" },
-    { "type": "image", "src": "images/spells-and-stuff/book.png", "alt": "Spells and Stuff Spell Book" }
+    }
   ],
   "skills": [
     "Unity & C#",
