@@ -11,7 +11,17 @@
   "tags": ["Unity", "C#", "Third Year Project"],
   "featured": false,
   "media": [
-    { "type": "image", "src": "images/menu.png", "alt": "Spells and Stuff Menu" }
+    {
+    	"type": "video",
+    	"src": "videos/spells-and-stuff/gameplay_compressed.mp4",
+    	"alt": "A video the core gameplay",
+    	"previewStart": 43,
+    	"previewEnd": 60
+    },
+    { "type": "image", "src": "images/spells-and-stuff/menu.png", "alt": "Spells and Stuff Menu" },
+    { "type": "image", "src": "images/spells-and-stuff/game.png", "alt": "Spells and Stuff Main Area" },
+    { "type": "image", "src": "images/spells-and-stuff/customer.png", "alt": "Spells and Stuff Customer" },
+    { "type": "image", "src": "images/spells-and-stuff/book.png", "alt": "Spells and Stuff Spell Book" }
   ],
   "skills": [
     "Unity",
