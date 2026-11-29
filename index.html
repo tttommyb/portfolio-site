@@ -346,7 +346,7 @@
     card.innerHTML = `
         <div class="card-media" style="position: relative; width: 100%; height: 200px;">
             <img src="${imageUrl}" alt="${project.title}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-            ${videoItem ? `<video src="${videoItem.src}" muted loop playsinline preload="none" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.25s ease; pointer-events: none;"></video>` : ''}
+            ${videoItem ? `<video src="${videoItem.src}" muted loop playsinline preload="auto" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.25s ease; pointer-events: none;"></video>` : ''}
         </div>
         <div class="card-body">
             <h3>${project.title}</h3>
@@ -358,6 +358,12 @@
     const videoEl = card.querySelector('video');
     const start = videoItem.previewStart || 0;
     const end = videoItem.previewEnd || null;
+
+   videoEl.addEventListener('loadedmetadata', () => {
+        if (start > 0) {
+            videoEl.currentTime = start;
+        }
+    });
 
     // Loop back to previewStart once previewEnd is reached
     if (end !== null) {
