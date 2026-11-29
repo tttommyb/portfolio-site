@@ -5,7 +5,7 @@
   "fullDescription": [
     "A small wizard sandbox game made for a game jam."
   ],
-  "image": "images/menu.png",
+  "image": "images/spells-and-stuff/menu.png",
   "playLink": "",
   "codeLink": "",
   "tags": ["Unity", "C#", "Third Year Project"],
