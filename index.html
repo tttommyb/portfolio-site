@@ -335,53 +335,70 @@
             }
 
             function buildCardElement(project, isClone = false) {
-                const card = document.createElement('div');
-                card.className = 'card';
-                if (isClone) card.classList.add('clone');
+    const card = document.createElement('div');
+    card.className = 'card';
+    if (isClone) card.classList.add('clone');
 
-                const imageUrl = project.image || '';
-                const description = project.description || '';
+    const imageUrl = project.image || '';
+    const description = project.description || '';
+    const videoItem = (project.media || []).find(m => m.type === 'video');
 
-                card.innerHTML = `
-                    <img src="${imageUrl}" alt="${project.title}">
-                    <div class="card-body">
-                        <h3>${project.title}</h3>
-                        <p>${description}</p>
-                    </div>
-                `;
+    card.innerHTML = `
+        <div class="card-media" style="position: relative; width: 100%; height: 200px;">
+            <img src="${imageUrl}" alt="${project.title}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            ${videoItem ? `<video src="${videoItem.src}" muted loop playsinline preload="none" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.25s ease; pointer-events: none;"></video>` : ''}
+        </div>
+        <div class="card-body">
+            <h3>${project.title}</h3>
+            <p>${description}</p>
+        </div>
+    `;
 
-                const buttonsDiv = document.createElement('div');
-                buttonsDiv.className = 'card-buttons';
+    if (videoItem) {
+        const videoEl = card.querySelector('video');
+        card.addEventListener('mouseenter', () => {
+            videoEl.style.opacity = '1';
+            videoEl.play().catch(() => {});
+        });
+        card.addEventListener('mouseleave', () => {
+            videoEl.style.opacity = '0';
+            videoEl.pause();
+            videoEl.currentTime = 0;
+        });
+    }
 
-                if (project.playLink) {
-                    const playButton = document.createElement('a');
-                    playButton.href = project.playLink;
-                    playButton.target = "_blank";
-                    playButton.textContent = "Play";
-                    buttonsDiv.appendChild(playButton);
-                }
+    const buttonsDiv = document.createElement('div');
+    buttonsDiv.className = 'card-buttons';
 
-                if (project.codeLink) {
-                    const codeButton = document.createElement('a');
-                    codeButton.href = project.codeLink;
-                    codeButton.target = "_blank";
-                    codeButton.textContent = "Code";
-                    buttonsDiv.appendChild(codeButton);
-                }
+    if (project.playLink) {
+        const playButton = document.createElement('a');
+        playButton.href = project.playLink;
+        playButton.target = "_blank";
+        playButton.textContent = "Play";
+        buttonsDiv.appendChild(playButton);
+    }
 
-                if (buttonsDiv.children.length > 0) {
-                    card.appendChild(buttonsDiv);
-                }
+    if (project.codeLink) {
+        const codeButton = document.createElement('a');
+        codeButton.href = project.codeLink;
+        codeButton.target = "_blank";
+        codeButton.textContent = "Code";
+        buttonsDiv.appendChild(codeButton);
+    }
 
-                card.addEventListener('click', (event) => {
-                    if (!event.target.closest('.card-buttons a')) {
-                        const targetUrl = project.detailLink || `project.html?id=${encodeURIComponent(project._id)}`;
-                        location.href = targetUrl;
-                    }
-                });
+    if (buttonsDiv.children.length > 0) {
+        card.appendChild(buttonsDiv);
+    }
 
-                return card;
-            }
+    card.addEventListener('click', (event) => {
+        if (!event.target.closest('.card-buttons a')) {
+            const targetUrl = project.detailLink || `project.html?id=${encodeURIComponent(project._id)}`;
+            location.href = targetUrl;
+        }
+    });
+
+    return card;
+}
 
             function displayCarousel(projects) {
                 const track = document.getElementById('highlightCarouselTrack');
