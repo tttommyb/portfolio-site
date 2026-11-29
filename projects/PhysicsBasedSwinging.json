@@ -12,8 +12,14 @@
   "tags": ["Unreal", "Blueprints", "Second Year Project"],
   "featured": true,
   "media": [
-    { "type": "video", "src": "videos/swinging-mechanic/GameplayDemo.mp4", "alt": "A video showcasing the mechanics" }
-  ],
+  {
+    "type": "video",
+    "src": "videos/swinging-mechanic/GameplayDemo.mp4",
+    "alt": "A video showcasing the mechanics",
+    "previewStart": 12,
+    "previewEnd": 22
+  }
+],
   "skills": [
     "Unreal Engine 5",
     "Blueprints",

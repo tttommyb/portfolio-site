@@ -354,18 +354,34 @@
         </div>
     `;
 
-    if (videoItem) {
-        const videoEl = card.querySelector('video');
-        card.addEventListener('mouseenter', () => {
-            videoEl.style.opacity = '1';
-            videoEl.play().catch(() => {});
-        });
-        card.addEventListener('mouseleave', () => {
-            videoEl.style.opacity = '0';
-            videoEl.pause();
-            videoEl.currentTime = 0;
+   if (videoItem) {
+    const videoEl = card.querySelector('video');
+    const start = videoItem.previewStart || 0;
+    const end = videoItem.previewEnd || null;
+
+    // Loop back to previewStart once previewEnd is reached
+    if (end !== null) {
+        videoEl.addEventListener('timeupdate', () => {
+            if (videoEl.currentTime >= end) {
+                videoEl.currentTime = start;
+            }
         });
     }
+
+    card.addEventListener('mouseenter', () => {
+        videoEl.style.opacity = '1';
+        if (videoEl.currentTime < start || (end !== null && videoEl.currentTime >= end)) {
+            videoEl.currentTime = start;
+        }
+        videoEl.play().catch(() => {});
+    });
+
+    card.addEventListener('mouseleave', () => {
+        videoEl.style.opacity = '0';
+        videoEl.pause();
+        videoEl.currentTime = start;
+    });
+}
 
     const buttonsDiv = document.createElement('div');
     buttonsDiv.className = 'card-buttons';
