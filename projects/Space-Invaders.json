@@ -11,7 +11,14 @@
   "tags": ["SFML", "C++", "First Year Project"],
   "featured": false,
   "media": [
-    { "type": "video", "src": "videos/space-invaders/demo.mp4" },
+    {
+    	"type": "video",
+    	"src": "videos/space-invaders/demo.mp4",
+    	"alt": "A video showcasing default level",
+    	"previewStart": 1,
+    	"previewEnd": 11
+    },
+
     { "type": "image", "src": "images/space-invaders/game.png", "alt": "The Game" },
     { "type": "image", "src": "images/space-invaders/menu.png", "alt": "The Main Menu" }
   ],

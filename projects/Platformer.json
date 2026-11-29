@@ -11,7 +11,14 @@
   "tags": ["SFML", "C++", "First Year Project"],
   "featured": true,
   "media": [
-    { "type": "video", "src": "videos/GIC-Platformer.mp4" },
+    {
+    	"type": "video",
+    	"src": "videos/GIC-Platformer.mp4",
+    	"alt": "A video showcasing the first level",
+    	"previewStart": 43,
+    	"previewEnd": 60
+    },
+
     { "type": "image", "src": "images/platformer/menu.png", "alt": "The Main Menu" },
     { "type": "image", "src": "images/platformer/level1.png", "alt": "Level 1" },
     { "type": "image", "src": "images/platformer/level2.png", "alt": "Level 2" },
